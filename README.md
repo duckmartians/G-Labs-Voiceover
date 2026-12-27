@@ -74,7 +74,7 @@ The app **updates itself** from GitHub Releases: on Windows it downloads the new
 
 ## Features
 
-![Main window](docs/screenshots/01-main.png)
+![Main window](docs/screenshots/en/cover.webp)
 
 - **Two engines, one workflow** - switch between **CapCut** and **Microsoft Edge** without changing anything else: same segment table, same settings, same exports. Edge has no quota, so it also serves as the fallback when CapCut throttles.
 - **Sentence-aware splitting** - one segment per sentence, per line, or **smart-pack** to a character budget; every segment generates, replays, regenerates and downloads on its own.
@@ -106,25 +106,25 @@ Some CapCut voices are one **multilingual** model rather than a native speaker -
 
 ### 🔊 Text to speech
 
-![Text to speech](docs/screenshots/01-main.png)
+![Text to speech](docs/screenshots/en/main.webp)
 
 The main workspace. Paste or import a script, choose the split mode, engine and voice, then **Generate all**. Each row of the segment table can be played, regenerated and downloaded on its own. With an imported SRT, turn on **fit to subtitle timing** to keep every line on its original cue. The **Play all & export** panel plays the merged result and exports MP3, SRT or a ZIP bundle.
 
 ### 💬 Dialogue
 
-![Dialogue](docs/screenshots/02-dialogue.png)
+![Dialogue](docs/screenshots/en/dialogue.webp)
 
 Write a conversation as `<Name> line`, one per line, and assign a voice to each character. The whole dialogue is generated in one run with a different voice per block, and the exported SRT keeps each speaker's name.
 
 ### 🎙 Voices
 
-![Voices](docs/screenshots/03-voices.png)
+![Voices](docs/screenshots/en/voices.webp)
 
 The voice catalog - 322 Edge voices and 121 CapCut voices. Preview each voice from its bundled sample and mark favourites; multilingual CapCut voices carry the 🌐 marker.
 
 ### 🕘 History
 
-![History](docs/screenshots/05-history.png)
+![History](docs/screenshots/en/history.webp)
 
 Every generation is saved automatically for the current session, searchable by content, and reloads into the tab it came from.
 
@@ -136,7 +136,7 @@ Paste proxies in any format (`host:port:user:pass`, `user:pass@host:port`, `sock
 
 ### 🌐 Webhook API
 
-![Webhook API](docs/screenshots/07-webhook.png)
+![Webhook API](docs/screenshots/en/webhook.webp)
 
 Turn Voiceover into a local automation server. The tab has the same blocks as G-Labs Studio:
 

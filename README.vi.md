@@ -74,7 +74,7 @@ Bấm **Đăng nhập với Google** bằng tài khoản Google đã liên kết
 
 ## Tính năng
 
-![Màn hình chính](docs/screenshots/01-main.png)
+![Màn hình chính](docs/screenshots/vi/cover.webp)
 
 - **Hai bộ máy, một quy trình** - chuyển qua lại **CapCut** và **Microsoft Edge** mà không đổi gì khác: cùng bảng đoạn, cùng thiết lập, cùng cách xuất. Edge không giới hạn lượt, nên còn là lối thoát khi CapCut bị siết.
 - **Tách câu thông minh** - mỗi câu một đoạn, mỗi dòng một đoạn, hoặc **gộp thông minh** theo số ký tự; từng đoạn tự tạo, nghe lại, tạo lại và tải riêng.
@@ -106,25 +106,25 @@ Một số giọng CapCut là **một model đa ngôn ngữ** chứ không phả
 
 ### 🔊 Đọc văn bản
 
-![Đọc văn bản](docs/screenshots/01-main.png)
+![Đọc văn bản](docs/screenshots/vi/main.webp)
 
 Không gian làm việc chính. Dán hoặc nhập kịch bản, chọn cách ngắt câu, bộ máy và giọng, rồi **Tạo tất cả**. Mỗi dòng trong bảng đoạn nghe, tạo lại và tải riêng được. Khi đã nhập SRT, bật **khớp thời lượng phụ đề** để mỗi câu nằm đúng mốc gốc. Khung **Nghe cả bài & xuất file** phát bản đã ghép và xuất MP3, SRT hoặc cả gói ZIP.
 
 ### 💬 Hội thoại
 
-![Hội thoại](docs/screenshots/02-dialogue.png)
+![Hội thoại](docs/screenshots/vi/dialogue.webp)
 
 Viết cuộc hội thoại theo dạng `<Tên> lời thoại`, mỗi dòng một câu, rồi gán giọng cho từng nhân vật. Cả đoạn hội thoại tạo trong một lượt với giọng riêng từng khối, và SRT xuất ra giữ tên người nói.
 
 ### 🎙 Giọng đọc
 
-![Giọng đọc](docs/screenshots/03-voices.png)
+![Giọng đọc](docs/screenshots/vi/voices.webp)
 
 Kho giọng - 322 giọng Edge và 121 giọng CapCut. Nghe thử từng giọng bằng mẫu có sẵn và đánh dấu yêu thích; giọng CapCut đa ngôn ngữ có nhãn 🌐.
 
 ### 🕘 Lịch sử
 
-![Lịch sử](docs/screenshots/05-history.png)
+![Lịch sử](docs/screenshots/vi/history.webp)
 
 Mỗi lượt tạo tự lưu trong phiên làm việc hiện tại, tìm được theo nội dung, và nạp lại đúng tab đã tạo ra nó.
 
@@ -136,7 +136,7 @@ Dán proxy đủ định dạng (`host:port:user:pass`, `user:pass@host:port`, `
 
 ### 🌐 Webhook API
 
-![Webhook API](docs/screenshots/07-webhook.png)
+![Webhook API](docs/screenshots/vi/webhook.webp)
 
 Biến Voiceover thành máy chủ tự động hoá cục bộ. Tab có các khối giống G-Labs Studio:
 
