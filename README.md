@@ -1,6 +1,6 @@
-<h1 align="center">G-Labs Voiceover</h1>
+<h1 align="center">G-Labs Voiceover: Scripts to MP3 voiceovers with SRT subtitles</h1>
 
-<p align="center"><b>A desktop app that turns a script into a finished voice-over - CapCut voices and 322 Microsoft Edge voices in one place, exported as one merged MP3 with matching SRT subtitles.</b></p>
+<p align="center"><b>Paste a script, pick a CapCut or Microsoft Edge voice, and get one merged MP3 with a timing-accurate SRT.</b></p>
 
 <p align="center">
   <b>English</b> ·
@@ -8,15 +8,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duckmartians/G-Labs-Voiceover/releases/latest/download/G-Labs-Voiceover-setup.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/G-Labs-Voiceover/releases/latest/download/G-Labs-Voiceover-mac-arm64.dmg"><img alt="Download for macOS (Apple Silicon)" src="https://img.shields.io/badge/Download-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/G-Labs-Voiceover/releases/latest/download/G-Labs-Voiceover-setup.exe"><img alt="G-Labs Voiceover: Download Windows" src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/G-Labs-Voiceover/releases/latest/download/G-Labs-Voiceover-mac-arm64.dmg"><img alt="G-Labs Voiceover: Download Mac Apple Silicon" src="https://img.shields.io/badge/Download-Mac%20Apple%20Silicon-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://duckspace.net/en/voiceover/"><img alt="Website" src="https://img.shields.io/badge/Website-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
+
+<p align="center"><a href="https://duckspace.net/en/voiceover/"><img alt="G-Labs Voiceover - Scripts to MP3 voiceovers with SRT subtitles" src="docs/screenshots/en/cover.webp" width="860"></a></p>
+
+Turn scripts into MP3 voiceovers with 121 CapCut and 322 Microsoft Edge voices: auto sentence splitting, SRT export, fit to existing subtitles, multi-voice dialogue, Webhook API.
+
+**Full guide, screenshots and videos: [duckspace.net/en/voiceover](https://duckspace.net/en/voiceover/)**
 
 ---
 
-## Install
+## Get started
 
-### Step 1 - Choose the right build
+### Download
 
 Download the latest version from **[Releases](https://github.com/duckmartians/G-Labs-Voiceover/releases/latest)** and pick the file for your machine:
 
@@ -27,7 +34,7 @@ Download the latest version from **[Releases](https://github.com/duckmartians/G-
 
 > There is **no Intel Mac build** - the `arm64` file will not open on an Intel Mac.
 
-### Step 2 - Install
+### Install
 
 <details open>
 <summary><b>🪟 On Windows</b></summary>
@@ -52,115 +59,71 @@ Download the latest version from **[Releases](https://github.com/duckmartians/G-
 
 </details>
 
-### Step 3 - Sign in (access comes with your G-Labs plan)
+### First steps
 
-**Voiceover is not sold on its own.** It unlocks for **your account with any active paid plan**: G-Labs Studio, Auto Flow / Auto Vibes (Lite or higher), **G-Labs Voice Studio**, **Suno Downloader** or **Flow Music Automation**. The free Basic plan alone does not unlock it. See [plans & tools](https://duckmartians.info).
-
-Click **Sign in with Google** and use the Google account linked to your G-Labs plan - the app opens your system browser to sign in. The license server confirms your plan each time the app opens and keeps re-checking it while the app runs; when the underlying plan expires, the app locks again. The voice-service configuration is delivered only to an entitled session, so **both engines (CapCut and Edge) need an eligible account**.
-
-The app **updates itself** from GitHub Releases: on Windows it downloads the new installer and runs it; on macOS it downloads the new `.dmg` and opens it for you to drag into Applications.
-
----
-
-## First run
-
-1. **Open the app and sign in with Google** using your account on a paid plan.
-2. **Open the Text to speech tab** and paste your script - or **Import file** to load a `.txt` or `.srt`.
-3. **Choose how to split** (per sentence, per line, or smart-pack by character count), pick the **CapCut** or **Microsoft Edge** engine and a **voice**.
-4. Press **Generate all**. Listen to each segment and regenerate any you don't like.
-5. Adjust **speed** and the **pause** between segments if needed, then **Export audio** (MP3), **Export subtitles** (SRT) or **Export bundle** (ZIP with both).
+1. **Sign in** - Sign in with Google using your account on a paid plan - the app opens your system browser to sign in.
+2. **Paste the script** - Paste text or import `.txt` / `.srt`, choose how to split sentences and the CapCut or Edge engine, then pick a voice.
+3. **Generate &amp; export** - Hit generate, listen to each segment, redo the ones you don’t like, then Export voiceover, Export subtitles or Export all.
 
 ---
 
 ## Features
 
-![Main window](docs/screenshots/en/cover.webp)
+The pictures show the Vietnamese interface; the app has 11 interface languages.
 
-- **Two engines, one workflow** - switch between **CapCut** and **Microsoft Edge** without changing anything else: same segment table, same settings, same exports. Edge has no quota, so it also serves as the fallback when CapCut throttles.
-- **Sentence-aware splitting** - one segment per sentence, per line, or **smart-pack** to a character budget; every segment generates, replays, regenerates and downloads on its own.
-- **Import .txt / .srt** - an SRT import keeps each cue's timing, and **"fit to subtitle timing"** speeds up any line longer than its cue (speed-up only, capped at 1.8×) so the merged audio follows the subtitle timeline.
-- **Dialogue mode** - write `<Name> line` per line, assign a voice per character, and the whole conversation generates in one run; the SRT keeps the speaker names.
-- **Speed & pause without regenerating** - the speed and silence-gap sliders re-merge locally: no new service calls, no quota spent.
-- **Exports** - merged MP3, SRT, or both in a ZIP. File names carry an index, the first words and a timestamp, so a new export never overwrites an earlier one.
-- **Voice preview** - every voice has a bundled sample to hear before generating; multilingual voices have one per language.
-- **Proxy pool** - paste proxies in many formats; CapCut/Edge requests rotate through them, with a re-check that detects the proxy type and flags dead ones.
-- **Webhook API** (opt-in) - a local HTTP server that scripts and AI agents can drive (see below).
-- **Remembers your work** - script draft, segment table, chosen voice, speed, pause, favourites, UI zoom, language and the open tab survive a relaunch.
-- **Whole-UI zoom** (70-140%) in the title bar, with real reflow.
-- **ffmpeg bundled** - nothing else to install, no GPU needed.
-- **11 interface languages** - Tiếng Việt, English, हिन्दी, Türkçe, Português, 简体中文, اردو (right-to-left), বাংলা, Русский, Español, ไทย.
+### Text to speech - two engines, one workflow
 
-### Which engine should I use?
+Switch CapCut ↔ Edge with one click, keeping the same segment table and settings. Split by sentence, by line or smart-merge by character count; every segment can be generated, played, redone and downloaded on its own. Import an SRT and turn on "fit to subtitle timing", and any line longer than its cue is sped up just enough (speed-up only, max 1.8×). Changing the speed or pauses re-merges locally - no new service calls, no quota used.
 
-| | CapCut | Microsoft Edge |
-|---|---|---|
-| Voices | 121 | **322** across 142 languages/locales |
-| Quota | limited per session | none |
-| Best for | the signature CapCut sound | volume work, rare languages |
+<img alt="G-Labs Voiceover: Text to speech - two engines, one workflow" src="docs/screenshots/en/main.webp" width="760">
 
-Some CapCut voices are one **multilingual** model rather than a native speaker - they carry a 🌐 marker because they read with a slight accent outside their primary language. Native voices sound natural; the marker lets you choose knowingly.
+### Multi-voice dialogue
+
+Write each line as `&lt;Name&gt; line`, assign one voice per character, and the whole dialogue is generated in one run; the SRT keeps the character names.
+
+<img alt="G-Labs Voiceover: Multi-voice dialogue" src="docs/screenshots/en/dialogue.webp" width="760">
+
+### Voice library
+
+322 Edge voices and 121 CapCut voices, with samples to preview before spending quota, plus favorites. Multilingual CapCut voices carry a 🌐 tag so you know they sound slightly accented outside their native language.
+
+<img alt="G-Labs Voiceover: Voice library" src="docs/screenshots/en/voices.webp" width="760">
+
+### Generation history
+
+Every run is saved automatically, searchable by content, and reloads into the tab it came from. Your script, chosen voice, speed, pauses and zoom level all survive an app restart.
+
+<img alt="G-Labs Voiceover: Generation history" src="docs/screenshots/en/history.webp" width="760">
+
+### Webhook API
+
+A local HTTP server (default `127.0.0.1:8788`) with an auto-generated API key, so scripts, automation tools or AI agents can submit text or a whole multi-segment script and download the merged `master.mp3`, plus SRT if requested. [Story Machine](https://duckspace.net/en/story-machine/) uses it for narration.
+
+<img alt="G-Labs Voiceover: Webhook API" src="docs/screenshots/en/webhook.webp" width="760">
 
 ---
 
-## Pages
+## Included with any paid plan
 
-### 🔊 Text to speech
+Voiceover is not sold on its own. It opens for an account with **any active paid plan**: Plus / Max of G-Labs Studio, Lite or higher of the Auto Flow / Auto Vibes extensions, **G-Labs Voice Studio**, **Suno Downloader** or **Flow Music Automation**. The free Basic plan alone does not unlock it.
 
-![Text to speech](docs/screenshots/en/main.webp)
+- Sign in with Google using your own account
+- The license server re-checks access each time the app opens
+- No GPU, no model downloads
+- The app only locks once every paid plan on your account has expired
 
-The main workspace. Paste or import a script, choose the split mode, engine and voice, then **Generate all**. Each row of the segment table can be played, regenerated and downloaded on its own. With an imported SRT, turn on **fit to subtitle timing** to keep every line on its original cue. The **Play all & export** panel plays the merged result and exports MP3, SRT or a ZIP bundle.
+---
 
-### 💬 Dialogue
+## Requirements and details
 
-![Dialogue](docs/screenshots/en/dialogue.webp)
-
-Write a conversation as `<Name> line`, one per line, and assign a voice to each character. The whole dialogue is generated in one run with a different voice per block, and the exported SRT keeps each speaker's name.
-
-### 🎙 Voices
-
-![Voices](docs/screenshots/en/voices.webp)
-
-The voice catalog - 322 Edge voices and 121 CapCut voices. Preview each voice from its bundled sample and mark favourites; multilingual CapCut voices carry the 🌐 marker.
-
-### 🕘 History
-
-![History](docs/screenshots/en/history.webp)
-
-Every generation is saved automatically for the current session, searchable by content, and reloads into the tab it came from.
-
-### ⚙️ Settings - proxy pool
-
-![Proxy pool](docs/screenshots/04-proxy.png)
-
-Paste proxies in any format (`host:port:user:pass`, `user:pass@host:port`, `socks5://…`, IPv6) into a saved list; CapCut/Edge requests rotate through it round-robin. **Re-check** probes each proxy, auto-detects its type (HTTP / SOCKS4 / SOCKS5) and flags the dead ones so you can remove them in one click. Passwords are masked in the list.
-
-### 🌐 Webhook API
-
-![Webhook API](docs/screenshots/en/webhook.webp)
-
-Turn Voiceover into a local automation server. The tab has the same blocks as G-Labs Studio:
-
-- **Server Control**: IP (`127.0.0.1` = this computer only, `0.0.0.0` or a LAN IP = other machines on your network), port (default `8788`), URL with a copy button, **Start Server** / **Stop Server**, and **Auto-start server when app launches**. IP and port are locked while the server runs.
-- **API Key**: send it as the `X-API-Key` header (or `Authorization: Bearer`). **Generate** makes a new key and the old one stops working at once; **Copy** copies it.
-- **Result storage**: audio made through the webhook is saved in its own folder (`<save folder>/audio`), with disk usage, auto-delete for files older than 1 / 3 / 7 / 14 / 30 days and a **Clean up** button that only touches that subfolder.
-- **Quick Start Guide**: 5 steps from getting a key to downloading the result, plus an **Open the webhook documentation** button to hand to an AI agent.
-
-Start the server, then call it from your own tools:
-
-```bash
-curl -X POST http://127.0.0.1:8788/api/tts \
-  -H "X-API-Key: <key from the panel>" -H "Content-Type: application/json" \
-  -d '{"provider":"edge","text":"Xin chào","voice":"vi-VN-HoaiMyNeural","srt":true}'
-# → { "task_id": "…" }  → poll GET /api/status/{id}  → download from /api/files
-```
-
-Submit `text` or a `segments` array and get one merged `master.mp3` (plus per-segment files and an SRT on request). Auth is a per-install API key generated by the app; generation only runs while your account is entitled; the server binds to `127.0.0.1` unless you open it to your LAN. The complete reference - every endpoint, body field and response shape - is in **[WEBHOOK.md](WEBHOOK.md)**, written so an AI agent can integrate from it directly.
-
-### 🌍 Right-to-left interface
-
-![Urdu interface](docs/screenshots/06-rtl-urdu.png)
-
-The interface switches between 11 languages; Urdu (اردو) uses a full right-to-left layout.
+| | |
+|---|---|
+| **Operating system** | Windows x64 · macOS Apple Silicon |
+| **Network** | Internet required - voices are generated on CapCut / Microsoft servers |
+| **Bundled** | FFmpeg - nothing extra to install |
+| **Interface languages** | 11 languages, including English and Vietnamese; UI zoom 70-140% |
+| **Version** | [See the latest release on GitHub](https://github.com/duckmartians/G-Labs-Voiceover/releases/latest) · the app updates itself |
+| **Install note** | On Windows the installer is digitally signed by DUCKMARTIANS (if SmartScreen still appears for a new version, click *More info → Run anyway*); on macOS right-click → *Open*, or run `xattr -dr com.apple.quarantine "/Applications/G-Labs Voiceover.app"`. |
 
 ---
 
@@ -190,3 +153,54 @@ Your text is sent to the CapCut or Microsoft Edge voice service (through your pr
 **macOS says the app is damaged / can't be opened** - it is not signed by Apple. Right-click → **Open** the first time, or run `xattr -dr com.apple.quarantine "/Applications/G-Labs Voiceover.app"`.
 
 **An update didn't install** - download the latest version manually from [Releases](https://github.com/duckmartians/G-Labs-Voiceover/releases/latest).
+
+---
+
+## FAQ
+
+**How do I get Voiceover?**<br>
+It is not sold separately. Buy any paid plan ([G-Labs Studio](https://duckspace.net/en/g-labs-studio/), Auto Flow / Auto Vibes, [G-Labs Voice Studio](https://duckspace.net/en/voice-studio/), [Suno Downloader](https://duckspace.net/en/suno-downloader/) or [Flow Music Automation](https://duckspace.net/en/flow-music-automation/)), then sign in to Voiceover with the same Google account.
+
+**Should I use CapCut or Edge?**<br>
+Edge: 322 voices, 142 languages/locales, no usage limit - best for volume and rare languages. CapCut: 121 voices with the signature CapCut sound, but a per-session quota.
+
+**Will the subtitles match my video?**<br>
+Import your original SRT and turn on "fit to subtitle timing": each line keeps its timestamp, and any line longer than its cue is sped up just enough (max 1.8×) so the merged MP3 follows the subtitle timeline.
+
+**Do I have to regenerate to change speed?**<br>
+No. Speed and the pause between segments are re-merged locally, without calling the voice service again.
+
+**Do I need a graphics card?**<br>
+No. The app runs no AI model locally; you only need Internet.
+
+**Where does my text go?**<br>
+To the CapCut or Microsoft Edge voice service. Settings, scripts and history stay on your computer; the G-Labs license server is only used to sign in and check access. See the [Privacy Policy](https://duckspace.net/privacy.html#en).
+
+**Is the webhook exposed to the network?**<br>
+By default it listens on `127.0.0.1` only and requires the API key; it only runs while your account has access. Opening it to your LAN is up to you.
+
+**Can I get a refund?**<br>
+Voiceover comes with the plan you bought, so refunds apply to that plan: within the first 24 hours after payment. Details in the [Refund Policy](https://duckspace.net/refunds.html#en) and [Terms](https://duckspace.net/terms.html#en).
+
+---
+
+## Documentation
+
+- [Detailed guide](docs/GUIDE.md): every page, option and tip
+- [Webhook API reference](WEBHOOK.md)
+
+---
+
+## More tools
+
+- [G-Labs Studio](https://duckspace.net/en/g-labs-studio/)
+- [G-Labs Voice Studio](https://duckspace.net/en/voice-studio/)
+- [G-Labs Story Machine](https://duckspace.net/en/story-machine/)
+- [Auto Flow](https://duckspace.net/en/auto-flow/)
+- [See every app](https://duckspace.net/en/apps/)
+
+---
+
+<p align="center"><a href="https://duckspace.net/en/">duckspace.net</a> · <a href="https://www.youtube.com/@duckmartians">YouTube</a> · <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a></p>
+
+<sub>G-Labs Voiceover is an independent tool, not affiliated with, sponsored or endorsed by ByteDance (CapCut) or Microsoft. CapCut, Microsoft and Edge are trademarks of their respective owners. Third-party voice services may change or limit access at any time; you are responsible for complying with each service’s terms.</sub>
